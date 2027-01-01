@@ -1,3 +1,2 @@
-# G#OST_TreasureStudio
-# G#OST_TreasureStudio
 # SMGwise
+# G#OST_TreasureStudio (former)
